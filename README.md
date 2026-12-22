@@ -32,5 +32,7 @@ Galeria de artes-base de personagens para os prompts da crônica Dream Team de S
 | Heihachi Mishima | Base / Karate | [PNG](heihachi-mishima-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/heihachi-mishima-base-v01.png) |
 | Craig Marduk | Base / Vale Tudo | [PNG](craig-marduk-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/craig-marduk-base-v01.png) |
 | Helena (mãe de Edu) | Base civil / vestido floral | [PNG](helena-mae-edu-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/helena-mae-edu-base-v01.png) |
+| Tagas Khru | Base / Muay Thai tradicional | [PNG](tagas-khru-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/tagas-khru-base-v01.png) |
+| M. Bison | Base / uniforme militar clássico | [PNG](m-bison-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/m-bison-base-v01.png) |
 
 Antes de preparar a cena, abra e inspecione as imagens de todos os personagens presentes, escolhendo as variantes confirmadas. Preserve rosto, cabelo, silhueta e detalhes de figurino; confirme o traje de cada protagonista com o autor antes de gerar. Personagem ocasional pode utilizar uma referência oficial sem arte-base própria. Novos arquivos seguem o padrão versionado `personagem-traje-v01.png`; não sobrescreva imagens aprovadas. Não incluir informações privadas ou notas de trama nesta galeria.
