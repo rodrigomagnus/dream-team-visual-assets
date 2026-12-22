@@ -10,6 +10,9 @@ Galeria de artes-base de personagens para os prompts da crônica Dream Team de S
 | Kiet | Social | [PNG](kiet-social-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/kiet-social-v01.png) |
 | Kiet | Referência de cabelo solto (qualquer traje) | [PNG](kiet-cabelo-solto-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/kiet-cabelo-solto-v01.png) |
 | Edu | Combate / Faísca | [PNG](edu-faisca-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/edu-faisca-v01.png) |
+| Edu | Capoeira tradicional | [PNG](edu-capoeira-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/edu-capoeira-v01.png) |
+| Edu | Luto / Social | [PNG](edu-luto-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/edu-luto-v01.png) |
+| Edu | Casual urbano | [PNG](edu-casual-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/edu-casual-v01.png) |
 | Raj | Combate / Yoga | [PNG](raj-combate-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/raj-combate-v01.png) |
 | Korlov | Combate / Wrestling | [PNG](korlov-combate-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/korlov-combate-v01.png) |
 | Vladmir Drago | Combate / Boxe | [PNG](drago-combate-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/drago-combate-v01.png) |
