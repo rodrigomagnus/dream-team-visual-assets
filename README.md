@@ -1,14 +1,23 @@
 # Dream Team | Referências visuais
-Galeria de artes de personagem para os prompts da crônica Dream Team de Street Fighter RPG.
 
-| Personagem | Traje | Imagem |
-|---|---|---|
-| Kiet | Combate / Muay Thai | [PNG](kiet-combate-v01.png) |
-| Edu | Combate / Faísca | [Avatar da ficha pública](https://www.sfrpg.com.br/wp-content/uploads/2022/09/file_00000000881851f69c4a0c3e794e20e7_conversation_id67ef3d68-dcec-8011-a66f-655f475770ddmessage_id55f1e26c-1ba8-4878-8c90-4fb0ae614b36-683x1024.png) |
-| Raj | Combate / Yoga | [PNG](raj-combate-v01.png) |
-| Korlov | Combate / Wrestling | [PNG](korlov-combate-v01.png) |
-| Vladmir Drago | Combate / Boxe | [Avatar da ficha pública](https://www.sfrpg.com.br/wp-content/uploads/2025/08/v-drago-683x1024.jpeg) |
+Galeria de artes-base de personagens para os prompts da crônica Dream Team de Street Fighter RPG. As imagens são referências de identidade e figurino da variante, não uma escolha automática de traje da cena.
 
-Kiet, Raj e Korlov são novas ilustrações do projeto; Edu e Drago permanecem hospedados no Street Fighter RPG Brasil, sem cópias neste repositório. Para incluir mais trajes, use nomes versionados no padrão `personagem-traje-v01.png` e adicione uma linha à tabela.
+| Personagem | Traje / variante | Imagem | Link direto |
+|---|---|---|---|
+| Kiet | Combate / Muay Thai | [PNG](kiet-combate-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/kiet-combate-v01.png) |
+| Edu | Combate / Faísca | [PNG](edu-faisca-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/edu-faisca-v01.png) |
+| Raj | Combate / Yoga | [PNG](raj-combate-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/raj-combate-v01.png) |
+| Korlov | Combate / Wrestling | [PNG](korlov-combate-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/korlov-combate-v01.png) |
+| Vladmir Drago | Combate / Boxe | [PNG](drago-combate-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/drago-combate-v01.png) |
+| Sagat | Combate / sem cicatriz | [PNG](sagat-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/sagat-base-v01.png) |
+| Sagat | Combate / com cicatriz | [PNG](sagat-pos-cicatriz-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/sagat-pos-cicatriz-v01.png) |
+| Dhalsim | Base / Yoga | [PNG](dhalsim-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/dhalsim-base-v01.png) |
+| Ryu | Base / Karate | [PNG](ryu-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/ryu-base-v01.png) |
+| Denzil Kincaid | Base casual | [PNG](denzil-kincaid-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/denzil-kincaid-base-v01.png) |
+| Guile | Base militar | [PNG](guile-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/guile-base-v01.png) |
+| Aka Zahn | Base / clérigo | [PNG](aka-zahn-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/aka-zahn-base-v01.png) |
+| Christie Monteiro | Base / Capoeira | [PNG](christie-monteiro-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/christie-monteiro-base-v01.png) |
+| Heihachi Mishima | Base / Karate | [PNG](heihachi-mishima-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/heihachi-mishima-base-v01.png) |
+| Craig Marduk | Base / Vale Tudo | [PNG](craig-marduk-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/craig-marduk-base-v01.png) |
 
-Ao gerar uma nova cena, abra apenas as referências necessárias e preserve rosto, cabelo, silhueta e os detalhes do figurino especificado.
+Antes de preparar a cena, abra e inspecione as imagens de todos os personagens presentes, escolhendo as variantes confirmadas. Preserve rosto, cabelo, silhueta e detalhes de figurino; confirme o traje de cada protagonista com o autor antes de gerar. Personagem ocasional pode utilizar uma referência oficial sem arte-base própria. Novos arquivos seguem o padrão versionado `personagem-traje-v01.png`; não sobrescreva imagens aprovadas. Não incluir informações privadas ou notas de trama nesta galeria.
