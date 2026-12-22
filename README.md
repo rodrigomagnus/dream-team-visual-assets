@@ -27,7 +27,7 @@ Galeria de artes-base de personagens para os prompts da crônica Dream Team de S
 | Ryu | Base / Karate | [PNG](ryu-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/ryu-base-v01.png) |
 | Denzil Kincaid | Base casual | [PNG](denzil-kincaid-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/denzil-kincaid-base-v01.png) |
 | Guile | Base militar | [PNG](guile-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/guile-base-v01.png) |
-| Aka Zahn | Base / clérigo | [PNG](aka-zahn-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/aka-zahn-base-v01.png) |
+| Aka Zahn | Base / clérigo, careca e sem barba ou bigode | [PNG](aka-zahn-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/aka-zahn-base-v01.png) |
 | Christie Monteiro | Base / Capoeira | [PNG](christie-monteiro-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/christie-monteiro-base-v01.png) |
 | Heihachi Mishima | Base / Karate | [PNG](heihachi-mishima-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/heihachi-mishima-base-v01.png) |
 | Craig Marduk | Base / Vale Tudo | [PNG](craig-marduk-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/craig-marduk-base-v01.png) |
