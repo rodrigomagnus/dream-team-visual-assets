@@ -16,6 +16,7 @@ Galeria de artes-base de personagens para os prompts da crônica Dream Team de S
 | Edu | Casual urbano / clima frio (alternativo) | [PNG](edu-casual-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/edu-casual-v01.png) |
 | Raj | Combate / Yoga | [PNG](raj-combate-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/raj-combate-v01.png) |
 | Korlov | Combate / Wrestling | [PNG](korlov-combate-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/korlov-combate-v01.png) |
+| Korlov | Empresário / Social | [PNG](korlov-empresario-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/korlov-empresario-v01.png) |
 | Vladmir Drago | Combate / Boxe | [PNG](drago-combate-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/drago-combate-v01.png) |
 | Sagat | Combate / sem cicatriz | [PNG](sagat-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/sagat-base-v01.png) |
 | Sagat | Combate / com cicatriz | [PNG](sagat-pos-cicatriz-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/sagat-pos-cicatriz-v01.png) |
