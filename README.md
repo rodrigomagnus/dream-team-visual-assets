@@ -67,3 +67,5 @@ Antes de preparar a cena, abra e inspecione as imagens de todos os personagens p
 | Kitana | Base / traje azul e leques | [PNG](kitana-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/kitana-base-v01.png) |
 | Mileena | Base / traje magenta e sai | [PNG](mileena-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/mileena-base-v01.png) |
 | Goro (Mortal Kombat) | Base / Shokan | [PNG](goro-mk-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/goro-mk-base-v01.png) |
+| Miguel Caballero Rojo | Base / camisa branca e faixa vermelha | [PNG](miguel-rojo-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/miguel-rojo-base-v01.png) |
+| Simon Greedwell | Base / terno vermelho e chapéu | [PNG](simon-greedwell-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/simon-greedwell-base-v01.png) |
