@@ -62,6 +62,7 @@ Antes de preparar a cena, abra e inspecione as imagens de todos os personagens p
 | Teik | Base / traje de guerreiro | [PNG](teik-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/teik-base-v01.png) |
 | Balrog | Base / boxe | [PNG](balrog-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/balrog-base-v01.png) |
 | Liu Kang | Base / combate | [PNG](liu-kang-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/liu-kang-base-v01.png) |
+| Sra. Kumari | Base / fase anterior às cirurgias | [PNG](sra-kumari-pre-cirurgias-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/sra-kumari-pre-cirurgias-v01.png) |
 | Sra. Kumari | Base / fase após cirurgias | [PNG](sra-kumari-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/sra-kumari-base-v01.png) |
 | Kitana | Base / traje azul e leques | [PNG](kitana-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/kitana-base-v01.png) |
 | Mileena | Base / traje magenta e sai | [PNG](mileena-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/mileena-base-v01.png) |
