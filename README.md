@@ -42,3 +42,27 @@ Galeria de artes-base de personagens para os prompts da crônica Dream Team de S
 | Vega | Base / calça roxo-ameixa e máscara | [PNG](vega-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/vega-base-v01.png) |
 
 Antes de preparar a cena, abra e inspecione as imagens de todos os personagens presentes, escolhendo as variantes confirmadas. Preserve rosto, cabelo, silhueta e detalhes de figurino; confirme o traje de cada protagonista com o autor antes de gerar. Personagem ocasional pode utilizar uma referência oficial sem arte-base própria. Novos arquivos seguem o padrão versionado `personagem-traje-v01.png`; não sobrescreva imagens aprovadas. Não incluir informações privadas ou notas de trama nesta galeria.
+
+
+## Novas referências aprovadas
+
+| Personagem | Traje / variante | Imagem | Link direto |
+|---|---|---|---|
+| Cody Travers | Final Fight / civil | [PNG](cody-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/cody-base-v01.png) |
+| T. Hawk | Base / Thunderfoot | [PNG](t-hawk-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/t-hawk-base-v01.png) |
+| Akuma | Base / Ansatsuken | [PNG](akuma-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/akuma-base-v01.png) |
+| Xiang Wei | Base / combate | [PNG](xiang-wei-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/xiang-wei-base-v01.png) |
+| Rose | Base / traje clássico | [PNG](rose-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/rose-base-v01.png) |
+| Dudu Pereira | Base / capoeira | [PNG](dudu-pereira-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/dudu-pereira-base-v01.png) |
+| Chizuru Kagura | Base / traje clássico | [PNG](chizuru-kagura-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/chizuru-kagura-base-v01.png) |
+| Sonya Blade | Base / uniforme verde | [PNG](sonya-blade-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/sonya-blade-base-v01.png) |
+| Kano | Base / implante facial | [PNG](kano-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/kano-base-v01.png) |
+| Raiden | Base / chapéu e traje branco e azul | [PNG](raiden-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/raiden-base-v01.png) |
+| Shang Tsung | Base / jovem | [PNG](shang-tsung-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/shang-tsung-base-v01.png) |
+| Teik | Base / traje de guerreiro | [PNG](teik-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/teik-base-v01.png) |
+| Balrog | Base / boxe | [PNG](balrog-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/balrog-base-v01.png) |
+| Liu Kang | Base / combate | [PNG](liu-kang-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/liu-kang-base-v01.png) |
+| Sra. Kumari | Base / fase após cirurgias | [PNG](sra-kumari-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/sra-kumari-base-v01.png) |
+| Kitana | Base / traje azul e leques | [PNG](kitana-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/kitana-base-v01.png) |
+| Mileena | Base / traje magenta e sai | [PNG](mileena-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/mileena-base-v01.png) |
+| Goro (Mortal Kombat) | Base / Shokan | [PNG](goro-mk-base-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/goro-mk-base-v01.png) |
