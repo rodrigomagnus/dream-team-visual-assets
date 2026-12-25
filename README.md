@@ -9,6 +9,9 @@ Galeria de artes-base de personagens para os prompts da crônica Dream Team de S
 | Kiet | Casual | [PNG](kiet-casual-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/kiet-casual-v01.png) |
 | Kiet | Social | [PNG](kiet-social-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/kiet-social-v01.png) |
 | Kiet | Referência de cabelo solto (qualquer traje) | [PNG](kiet-cabelo-solto-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/kiet-cabelo-solto-v01.png) |
+| Kiet | Animalidade / forma completa, com o manto do jaguar | [PNG](kiet-animalidade-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/kiet-animalidade-v01.png) |
+| Kiet | Animalidade / só o corpo, sem o manto | [PNG](kiet-animalidade-sem-aura-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/kiet-animalidade-sem-aura-v01.png) |
+| Kiet | Animalidade / só o manto de energia | [PNG](kiet-animalidade-aura-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/kiet-animalidade-aura-v01.png) |
 | Edu | Combate / Faísca | [PNG](edu-faisca-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/edu-faisca-v01.png) |
 | Edu | Capoeira tradicional | [PNG](edu-capoeira-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/edu-capoeira-v01.png) |
 | Edu | Luto / Social | [PNG](edu-luto-v01.png) | [Raw](https://raw.githubusercontent.com/rodrigomagnus/dream-team-visual-assets/main/edu-luto-v01.png) |
